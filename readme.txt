@@ -1,2 +1,2 @@
 trm
-gamma1
+gamma2
